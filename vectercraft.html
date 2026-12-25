@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VecterCraft</title>
+  <link rel="icon" href="https://getartcraft.com/images/apps/vectorcraft/icon.webp">
+  <style>
+    /* 画面全体の余白をなくし、スクロールバーの二重表示を防ぐ */
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    /* iframeをウィンドウ全体に広げる */
+    iframe {
+      width: 100vw;
+      height: 100vh;
+      border: none; /* デフォルトの枠線を消す */
+      display: block; /* 下部にできる微小な隙間を防ぐ */
+    }
+  </style>
+</head>
+<body>
+
+  <!-- src="..." に表示させたいURLを指定 -->
+  <iframe src="https://yoshi933.github.io/artcraft-webapp/apps/vectorcraft/" allowfullscreen></iframe>
+
+</body>
+</html>
